@@ -3,7 +3,7 @@
 [credential "https://gist.github.com"]
 	helper = !/usr/bin/gh auth git-credential
 [user]
-	email = 176315912+AJBvAntMet@users.noreply.github.com
+	email = anthony.metcalf@ajbell.co.uk
 	name = Anthony Metcalf
 	signingkey = /home/ametca/.ssh/id_ed25519_signing.pub
 [pull]
