@@ -89,7 +89,10 @@ fi
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
+alias lt='eza --tree --icons'
 alias bat='batcat'
+alias vi='nvim'
+alias vim='nvim'
 
 # Add an "alert" alias for long running commands.  Use like so:
 #   sleep 10; alert
@@ -115,6 +118,10 @@ if ! shopt -oq posix; then
   fi
 fi
 PATH=$PATH:/home/ametca/.local/bin
-export EDITOR=vim
+export EDITOR=nvim
 cd ~/repos
 eval "$(mise activate bash)"
+eval "$(starship init bash)"
+
+# bellctl shell completion
+[ -f "/home/ametca/.local/share/bellctl/completion.bash" ] && source "/home/ametca/.local/share/bellctl/completion.bash"
