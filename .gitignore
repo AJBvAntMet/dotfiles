@@ -1,2 +1,4 @@
 .aws/credentials
 .cdk/cache/accounts_partitions.json
+aws/dot-aws/credentials
+cdk/dot-cdk/cache/accounts_partitions.json
