@@ -1,0 +1,9 @@
+Host ssh.bitbucket.org
+    HostName ssh.bitbucket.org
+    User git
+    IdentityFile ~/.ssh/id_ed25519_signing
+    IdentitiesOnly yes
+Host *
+    IdentityFile ~/.ssh/id_ed25519_sk
+    IdentitiesOnly yes
+
