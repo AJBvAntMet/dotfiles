@@ -119,6 +119,7 @@ if ! shopt -oq posix; then
 fi
 PATH=$PATH:/home/ametca/.local/bin
 export EDITOR=nvim
+export SSH_SK_HELPER="/mnt/c/Windows/System32/OpenSSH/ssh-sk-helper.exe"
 cd ~/repos
 eval "$(mise activate bash)"
 eval "$(starship init bash)"
