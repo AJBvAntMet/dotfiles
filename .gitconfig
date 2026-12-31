@@ -10,6 +10,7 @@
 	rebase = true
 [core]
 	pager = batcat
+	sshCommand = /mnt/c/Windows/System32/OpenSSH/ssh.exe
 [commit]
 	gpgsign = true
 
